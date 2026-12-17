@@ -63,7 +63,7 @@ export function PortalCliente() {
         <div className="lg:w-1/2 flex justify-center lg:justify-end">
           <div className="relative w-64 h-[550px] bg-adv-creme rounded-[2.5rem] border-[5px] border-white shadow-2xl overflow-hidden">
             <img 
-              src="astreaapp.jpg" 
+              src="astreaapp.webp" 
               alt="Print da tela do Astrea" 
               className="w-full h-full object-cover object-top"
             />

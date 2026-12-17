@@ -28,7 +28,7 @@ export function Sobre() {
           
           <div className="w-full h-[450px] lg:h-[500px] relative overflow-hidden bg-adv-marrom/5">
              <img 
-               src="/escritorio.jpg" 
+               src="/escritorio.webp" 
                alt="Interior do escritório Lima d'Arrochella Advocacia" 
                className="w-full h-full object-cover object-center"
              />

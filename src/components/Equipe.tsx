@@ -7,27 +7,27 @@ export function Equipe() {
 
   const certificados = [
     { id: 1, titulo: 'Alta Performance Negocios', tipo: 'Capacitação', src: [
-        '/certificados/certificado-alta-perfomance-p1.png',
-        '/certificados/certificado-alta-perfomance-p2.png'
+        '/certificados/certificado-alta-perfomance-p1.webp',
+        '/certificados/certificado-alta-perfomance-p2.webp'
       ]  },
     { id: 2, titulo: 'Expert em Execução', tipo: 'Prática Jurídica', src: [
-        '/certificados/certificado-expert-execucao-p1.png',
-        '/certificados/certificado-expert-execucao-p2.png'
+        '/certificados/certificado-expert-execucao-p1.webp',
+        '/certificados/certificado-expert-execucao-p2.webp'
     ] },
     { 
-      id: 3, titulo: 'Gestão de Tempo e Produtividade', tipo: 'Desenvolvimento', src: '/certificados/certificado-gestao-tempo-p1.png' },
-    { id: 4, titulo: 'Contestação e Reconvenção', tipo: 'Prática Jurídica', src: '/certificados/certificado-contestacao.png' },
-    { id: 5, titulo: 'Direito do Consumidor', tipo: 'Especialização', src: '/certificados/certificado-consumidor.png' },
+      id: 3, titulo: 'Gestão de Tempo e Produtividade', tipo: 'Desenvolvimento', src: '/certificados/certificado-gestao-tempo-p1.webp' },
+    { id: 4, titulo: 'Contestação e Reconvenção', tipo: 'Prática Jurídica', src: '/certificados/certificado-contestacao.webp' },
+    { id: 5, titulo: 'Direito do Consumidor', tipo: 'Especialização', src: '/certificados/certificado-consumidor.webp' },
     { id: 6, titulo: 'Custas e GRERJ ESAJ TJRJ', tipo: 'Prática Processual', src: [
-        '/certificados/certificado-custas-p1.png',
-        '/certificados/certificado-custas-p2.png'
+        '/certificados/certificado-custas-p1.webp',
+        '/certificados/certificado-custas-p2.webp'
     ] },
-    { id: 7, titulo: 'NR-1', tipo: 'Segurança e Trabalho', src: '/certificados/certificado-nr1.png' },
+    { id: 7, titulo: 'NR-1', tipo: 'Segurança e Trabalho', src: '/certificados/certificado-nr1.webp' },
     { id: 8, titulo: 'Trabalho Plataformizado (TST)', tipo: 'Direito do Trabalho', src: [
-        '/certificados/certificado-tst-plataformas-p1.png',
-        '/certificados/certificado-tst-plataformas-p2.png'
+        '/certificados/certificado-tst-plataformas-p1.webp',
+        '/certificados/certificado-tst-plataformas-p2.webp'
     ] },
-    { id: 9, titulo: 'Dados e IA', tipo: 'Tecnologia e LGPD', src: '/certificados/certificado-dados-ia.png' },
+    { id: 9, titulo: 'Dados e IA', tipo: 'Tecnologia e LGPD', src: '/certificados/certificado-dados-ia.webp' },
   ];
 
   // Funções auxiliares para navegação de páginas do certificado
@@ -81,7 +81,7 @@ export function Equipe() {
           <div className="md:w-2/5 w-full h-96 md:h-auto relative overflow-hidden bg-white">
             {/* A Renata está a 42% da largura da foto; 119% (50/42) a centraliza no quadro */}
             <img 
-              src="/RenataFotoEquipe.jpg"
+              src="/RenataFotoEquipe.webp"
               alt="Dra. Renata L. Sequeira d’Arrochella" 
               className="absolute top-0 left-0 w-[119%] max-w-none h-full object-cover object-[42%_top]"
             />
