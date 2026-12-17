@@ -78,11 +78,12 @@ export function Equipe() {
         {/* Card Principal da Dra. Renata */}
         <div className="bg-adv-branco rounded-3xl shadow-xl overflow-hidden flex flex-col md:flex-row items-stretch border border-adv-marrom/10">
           
-          <div className="md:w-2/5 w-full h-96 md:h-auto relative bg-white">
+          <div className="md:w-2/5 w-full h-96 md:h-auto relative overflow-hidden bg-white">
+            {/* A Renata está a 42% da largura da foto; 119% (50/42) a centraliza no quadro */}
             <img 
-              src="/foto-renata.jpg" 
+              src="/RenataFotoEquipe.jpg"
               alt="Dra. Renata L. Sequeira d’Arrochella" 
-              className="absolute inset-0 w-full h-full object-cover object-top"
+              className="absolute top-0 left-0 w-[119%] max-w-none h-full object-cover object-[42%_top]"
             />
           </div>
 
